@@ -1,0 +1,13 @@
+{
+  "addons": {
+    "shop-desk@pricecarpets": {
+      "updates": [
+        {
+          "version": "2.5.0",
+          "update_link": "https://malshib247.github.io/shop-desk-updates/shop-desk-2.5.0.xpi",
+          "update_hash": "sha256:5b3b6f9ed6bb56a850366c4feb4494c114fdec53a96d57ee64f720825fe674d7"
+        }
+      ]
+    }
+  }
+}
