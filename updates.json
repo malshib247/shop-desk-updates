@@ -76,6 +76,11 @@
           "version": "2.10.1",
           "update_link": "https://malshib247.github.io/shop-desk-updates/shop-desk-2.10.1.xpi",
           "update_hash": "sha256:fced9bf706b933318fc52a8c7e6e561331aa20a2771639046edd07a6841fe601"
+        },
+        {
+          "version": "2.10.2",
+          "update_link": "https://malshib247.github.io/shop-desk-updates/shop-desk-2.10.2.xpi",
+          "update_hash": "sha256:23865588bb6b541bc28aabdaf4573a809f6834be99e4d0b394a3adfb2aa5c840"
         }
       ]
     }
